@@ -159,6 +159,10 @@
         <li>The track you’re on follows the player</li>
         <li>Album art and full titles on screen, even though the player can’t show them</li>
       </ul>
+      <aside class="note-card" aria-label="About MiniDisc text encoding">
+        <b>JIS then, UTF-8 now.</b>
+        <span>Original Japanese-market MiniDisc players only read and play titles in JIS. Newtro catalogs in UTF-8 instead, so the full, correct title lives in your library, whatever the player itself can display.</span>
+      </aside>
     </header>
   </div>
 </section>
@@ -177,11 +181,13 @@
       <li>Rain</li><li>Clear</li><li>Cloudy</li><li>Snow</li><li>Auto · Evening</li>
     </ul>
   </div>
-  <figure class="shot rooms-card" data-open>
+</section>
+
+<figure class="shot rooms-card" data-open>
     <img src="screenshots/listening-session.jpg" alt="Listening Sessions: a curved gallery of rooms including Mountain Retreat, Zen Garden, Ocean Sanctuary and Shibuya Cafe." width="2802" height="1932" loading="lazy">
     <figcaption>Pick a room, pair it with a record, a podcast or a book.</figcaption>
   </figure>
-</section>
+
 
 <!-- 05 BEYOND -->
 <section class="chapter beyond" id="beyond">
@@ -261,6 +267,34 @@
   </div>
 </section>
 
+<!-- 08 LINEAGE -->
+<section class="chapter lineage" id="lineage">
+  <div class="lineage-grid">
+    <header class="chapter-head reveal">
+      <span class="num">08</span>
+      <h2>It started as a <em>MiniDisc</em> tool.</h2>
+      <p>Newtro is the latest version of <a class="inline" href="https://github.com/chrishuangcf/minidisc-library" target="_blank" rel="noopener">Minidisc Album Library</a>, a project that set out to give a MiniDisc deck a second life with a modern, metadata-rich interface. That original is still online as this app’s previous version.</p>
+      <p>Between then and now it has been through a long series of revisions. Each one widened the question from “how do I catalog my MiniDiscs?” to “how do I keep everything I own in one calm place?” Newtro is where that has landed so far.</p>
+      <a class="link-arrow" href="https://github.com/chrishuangcf/minidisc-library" target="_blank" rel="noopener">View the previous version on GitHub <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <div class="reveal">
+      <table class="compare">
+        <caption class="sr-only">Previous version compared with Newtro</caption>
+        <thead><tr><th scope="col"></th><th scope="col">Then <small>Minidisc Album Library</small></th><th scope="col">Now <small>Newtro.</small></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Media</th><td>MiniDisc</td><td>CD, MiniDisc, vinyl, cassette, digital files, podcasts, radio, audiobooks, eBooks</td></tr>
+          <tr><th scope="row">Runs as</th><td>A web app in Chrome or Edge, talking to the player over WebUSB, started with Docker</td><td>A desktop app with its own library on your machine</td></tr>
+          <tr><th scope="row">Cataloging</th><td>Load a disc’s TOC, match it on MusicBrainz, edit titles, save to disc or library</td><td>All of that, plus CDs sensed by disc ID, “rip &amp; save” or “catalog only”, and covers and UTF-8 titles across the library</td></tr>
+          <tr><th scope="row">Playback</th><td>Remote control for the MiniDisc player</td><td>Still a MiniDisc remote, and now a player for your files, with 3D decks, a queue and an audiophile signal-path console</td></tr>
+          <tr><th scope="row">Feel</th><td>A utilitarian editor</td><td>A designed home: listening rooms, a bookshelf, a coverflow</td></tr>
+        </tbody>
+      </table>
+      <p class="carried"><b>Carried forward:</b> local-first (no cloud account), rich UTF-8 metadata with artwork, auto-recognition when you reinsert a disc, and the same TOC editing at the heart of it.</p>
+    </div>
+  </div>
+</section>
+
 <!-- GET -->
 <section class="get" id="get">
   <p class="eyebrow">Personal edition</p>
@@ -277,6 +311,7 @@
 <footer class="foot">
   <span class="foot-mark">Newtro.</span>
   <p>Reviving retro audio with modern tools.</p>
+  <a class="foot-prev" href="https://github.com/chrishuangcf/minidisc-library" target="_blank" rel="noopener">Previous version ↗</a>
   <a href="#top">Back to top ↑</a>
 </footer>
 
