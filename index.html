@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newtro. — Media Library</title>
+<meta name="description" content="Newtro is a personal media library for CDs, MiniDiscs, vinyl, digital files, podcasts, radio and books — kept in one calm room.">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="wordmark" href="#top" aria-label="Newtro. home">
+    <svg viewBox="0 0 48 48" width="26" height="26" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="24" r="13" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/><circle cx="24" cy="24" r="4.5" fill="currentColor"/></svg>
+    <span>Newtro.</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#catalog">Catalog</a>
+    <a href="#library">Library</a>
+    <a href="#minidisc">MiniDisc</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#shelf">Bookshelf</a>
+    <a href="#audiophile">Audiophile</a>
+  </nav>
+  <a class="nav-cta" href="#get">Get Newtro</a>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow reveal">At home with Newtro</p>
+    <h1 class="reveal">Every record, book and broadcast, <em>in one room.</em></h1>
+    <p class="lede reveal">A catalog for the media you actually own. Slide in a CD, plug in a MiniDisc player, drop in a FLAC: Newtro knows what it is, names it properly, and puts it on the shelf with its cover.</p>
+    <div class="hero-actions reveal">
+      <a class="btn" href="#catalog">See how cataloging works <span aria-hidden="true">↓</span></a>
+      <a class="link-arrow" href="#minidisc">MiniDisc remote <span aria-hidden="true">→</span></a>
+    </div>
+    <dl class="hero-facts reveal">
+      <div><dt>Plays</dt><dd>CD · MiniDisc · Vinyl · Cassette · Digital</dd></div>
+      <div><dt>Also holds</dt><dd>Podcasts · Radio · Audiobooks · eBooks</dd></div>
+      <div><dt>Runs on</dt><dd>macOS desktop · Windows is still in testing</dd></div>
+    </dl>
+  </div>
+
+  <div class="hero-stage" data-tilt>
+    <figure class="shot hero-shot">
+      <img src="screenshots/home-dashboard.jpg" alt="The Newtro home screen: a greeting, a 'One more track' hero with three album covers fanned like photographs, and a row of recently played albums." width="2796" height="1930" fetchpriority="high">
+    </figure>
+    <span class="stage-tag">Home · evening</span>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Compact Disc</span><i></i><span>MiniDisc</span><i></i><span>Vinyl</span><i></i><span>Cassette</span><i></i><span>FLAC</span><i></i><span>DSD</span><i></i><span>Hi-Res</span><i></i><span>Podcasts</span><i></i><span>Internet radio</span><i></i><span>Audiobooks</span><i></i><span>eBooks</span><i></i>
+    <span>Compact Disc</span><i></i><span>MiniDisc</span><i></i><span>Vinyl</span><i></i><span>Cassette</span><i></i><span>FLAC</span><i></i><span>DSD</span><i></i><span>Hi-Res</span><i></i><span>Podcasts</span><i></i><span>Internet radio</span><i></i><span>Audiobooks</span><i></i><span>eBooks</span><i></i>
+  </div>
+</div>
+
+<!-- 01 CATALOG -->
+<section class="chapter catalog" id="catalog">
+  <header class="chapter-head reveal">
+    <span class="num">01</span>
+    <h2>Cataloging is <em>the whole point.</em></h2>
+    <p>Everything else in Newtro hangs off one idea: your physical media deserves a proper record. Put the disc in, or plug the player in, and Newtro notices. You decide how far to take it.</p>
+  </header>
+
+  <div class="cat" data-cat>
+    <div class="cat-switch" role="tablist" aria-label="Choose a medium">
+      <button role="tab" id="cat-t-cd" aria-selected="true" aria-controls="cat-cd"><span>Compact Disc</span><small>Insert it</small></button>
+      <button role="tab" id="cat-t-md" aria-selected="false" aria-controls="cat-md" tabindex="-1"><span>MiniDisc · NetMD</span><small>Plug it in</small></button>
+    </div>
+
+    <div class="cat-panel" id="cat-cd" role="tabpanel" aria-labelledby="cat-t-cd">
+      <div class="cat-copy">
+        <h3>The drive wakes up, <em>Newtro asks.</em></h3>
+        <p>Newtro senses a CD the moment it’s in the drive and reads its disc ID. If you already catalogued it, it stays quiet. If not, you choose:</p>
+        <div class="choice">
+          <div><b>Rip &amp; save</b><span>Pick tracks and a format (FLAC, WAV, and more). Files come out tagged with the real track names, artist and cover.</span></div>
+          <div><b>Catalog only</b><span>Keep the record without the files. Fill in the album, add a cover, save it to the shelf.</span></div>
+        </div>
+        <ol class="steps">
+          <li><b>Sense.</b> The disc ID is read from the drive; no typing.</li>
+          <li><b>Match.</b> Artist, tracks and cover are looked up. Fix anything that’s off.</li>
+          <li><b>Save.</b> Optionally save and rip in a single click.</li>
+          <li><b>Remember.</b> It stays a CD in your library, whatever format the files are in, and the same disc is never asked about twice.</li>
+        </ol>
+      </div>
+      <div class="cat-shots">
+        <figure class="shot disc-a" data-open data-tilt-soft><img src="screenshots/library-import-cd.jpg" alt="Import from Disc: a 3D CD player, the track list with per-track status, and ripping settings for format, bit depth and output folder." width="2800" height="1936" loading="lazy"><figcaption>Import from Disc</figcaption></figure>
+        <figure class="shot disc-b" data-open data-tilt-soft><img src="screenshots/library-album-editing.jpg" alt="Create Album Data: title, artist, cover and track names before saving to the library." width="2796" height="1932" loading="lazy"><figcaption>Create Album Data</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="cat-panel" id="cat-md" role="tabpanel" aria-labelledby="cat-t-md" hidden>
+      <div class="cat-copy">
+        <h3>An old disc, <em>catalogued like it’s new.</em></h3>
+        <p>Connect a NetMD player over USB and Newtro reads the disc’s table of contents straight off the MiniDisc. From there it’s the same shelf as everything else.</p>
+        <aside class="note-card" aria-label="About MiniDisc text encoding">
+          <b>JIS then, UTF-8 now.</b>
+          <span>Original Japanese-market MiniDisc players only read and play titles in JIS, so anything outside that character set never made it onto the disc. Newtro catalogs in UTF-8 instead: the full, correct title lives in your library, whatever the player itself can display.</span>
+        </aside>
+        <ol class="steps">
+          <li><b>Load the TOC.</b> Track count, lengths and titles come off the disc itself.</li>
+          <li><b>Catalog it properly.</b> Add the album cover, the artist and the year. Titles in your library are UTF-8, so Japanese, Chinese, Korean, accents and symbols all just work.</li>
+          <li><b>Write it back.</b> Send the track names back into the MiniDisc’s TOC, so the player’s own display finally reads right.</li>
+          <li><b>Find it again.</b> Plug the same disc in later and Newtro lands on its album.</li>
+        </ol>
+      </div>
+      <div class="cat-shots">
+        <figure class="shot disc-a" data-open data-tilt-soft><img src="screenshots/library-album-editing.jpg" alt="Create Album Data: title, artist, cover and track names, ready to save to the library or write back to a MiniDisc." width="2796" height="1932" loading="lazy"><figcaption>Cover, UTF-8 titles, TOC write-back</figcaption></figure>
+        <figure class="shot disc-b" data-open data-tilt-soft><img src="screenshots/library-3d-model-player.jpg" alt="A 3D MiniDisc deck with the MiniDisc remote mode and Device Connected status." width="2799" height="1930" loading="lazy"><figcaption>A connected NetMD deck</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 LIBRARY -->
+<section class="chapter" id="library">
+  <header class="chapter-head reveal">
+    <span class="num">02</span>
+    <h2>One shelf, <em>six ways</em> to look at it.</h2>
+    <p>Albums keep the format they came in. A CD stays a CD, a MiniDisc stays a MiniDisc, even when the files on disk are FLAC. Browse by list, grid or coverflow, and play on a deck that looks like the thing it replaces.</p>
+  </header>
+
+  <div class="tabs-stage" data-tabs>
+    <ol class="tab-list" role="tablist" aria-label="Library views">
+      <li><button role="tab" aria-selected="true" data-src="screenshots/library-grid.jpg" data-alt="The music library as a list: format, year and duration for every album, with filters for vinyl, cassette, CD, MiniDisc, hi-res and digital." data-cap="Filter by the format you own."><b>List</b><span>Format, year, duration. Filter by medium.</span></button></li>
+      <li><button role="tab" aria-selected="false" data-src="screenshots/library-coverflow.jpg" data-alt="The library as a coverflow of album artwork." data-cap="Flick through the covers."><b>Coverflow</b><span>Let the artwork do the browsing.</span></button></li>
+      <li><button role="tab" aria-selected="false" data-src="screenshots/library-3d-model-player.jpg" data-alt="A 3D MiniDisc deck beside the album list, with transport controls and output details." data-cap="A 3D deck for every format."><b>The deck</b><span>A 3D player that matches the medium.</span></button></li>
+      <li><button role="tab" aria-selected="false" data-src="screenshots/library-player-fullscreen.jpg" data-alt="The full-screen now-playing view." data-cap="Full screen, nothing else."><b>Full screen</b><span>Just the record and the room.</span></button></li>
+      <li><button role="tab" aria-selected="false" data-src="screenshots/library-statistics.jpg" data-alt="Listening statistics for the library." data-cap="What you actually listen to."><b>Statistics</b><span>Your last thirty days, counted.</span></button></li>
+      <li><button role="tab" aria-selected="false" data-src="screenshots/library-activities.jpg" data-alt="Recently played and recently added lists next to a 3D CD player." data-cap="Played and added, side by side."><b>Activity</b><span>Recently played, recently added.</span></button></li>
+    </ol>
+    <figure class="shot stage-shot" data-open>
+      <img id="lib-img" src="screenshots/library-grid.jpg" alt="The music library as a list: format, year and duration for every album, with filters for vinyl, cassette, CD, MiniDisc, hi-res and digital." width="2796" height="1932" loading="lazy">
+      <figcaption id="lib-cap">Filter by the format you own.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 03 MINIDISC REMOTE -->
+<section class="chapter remote" id="minidisc">
+  <div class="remote-grid">
+    <figure class="shot remote-shot" data-open><img src="screenshots/library-3d-model-player.jpg" alt="The Newtro player in MiniDisc remote mode: transport controls, track numbers and a Device Connected indicator." width="2799" height="1930" loading="lazy"><figcaption>Remote mode · Device connected</figcaption></figure>
+    <header class="chapter-head reveal">
+      <span class="num">03</span>
+      <h2>Your MiniDisc player, <em>with a remote that’s your computer.</em></h2>
+      <p>With a NetMD player connected, the app doubles as its remote. Play, pause, skip and jump to any track from the screen while the music comes out of the player, with no wired remote and no reaching for the buttons.</p>
+      <ul class="ticks">
+        <li>Control playback from the app while you listen</li>
+        <li>The track you’re on follows the player</li>
+        <li>Album art and full titles on screen, even though the player can’t show them</li>
+      </ul>
+    </header>
+  </div>
+</section>
+
+<!-- 04 ROOMS -->
+<section class="rooms" id="rooms">
+  <div class="rooms-bg" data-parallax>
+    <img src="screenshots/now-in-space.jpg" alt="A rain-streaked mountain cabin: fireplace, turntable, amplifier, headphones and a laptop on a desk, with the player floating at the top." width="2798" height="1934" loading="lazy">
+  </div>
+  <div class="rooms-veil"></div>
+  <div class="rooms-copy reveal">
+    <span class="num">04</span>
+    <h2>Music sounds different <em>somewhere.</em></h2>
+    <p>Listening Sessions pair what you’re playing with a room: a mountain retreat in the rain, a zen garden, a rooftop in Shibuya. Change the weather. Let the time of day follow the clock.</p>
+    <ul class="weather" aria-label="Weather choices in a room">
+      <li>Rain</li><li>Clear</li><li>Cloudy</li><li>Snow</li><li>Auto · Evening</li>
+    </ul>
+  </div>
+  <figure class="shot rooms-card" data-open>
+    <img src="screenshots/listening-session.jpg" alt="Listening Sessions: a curved gallery of rooms including Mountain Retreat, Zen Garden, Ocean Sanctuary and Shibuya Cafe." width="2802" height="1932" loading="lazy">
+    <figcaption>Pick a room, pair it with a record, a podcast or a book.</figcaption>
+  </figure>
+</section>
+
+<!-- 05 BEYOND -->
+<section class="chapter beyond" id="beyond">
+  <header class="chapter-head reveal">
+    <span class="num">05</span>
+    <h2>The music is <em>the doorway.</em></h2>
+    <p>Every artist in your library has a dossier. Podcasts and internet radio sit on the same shelf, so the evening doesn’t stop when the album does.</p>
+  </header>
+  <div class="rail-wrap">
+    <div class="rail" data-rail tabindex="0" aria-label="Discovery, podcasts and radio screenshots">
+      <figure class="shot rail-item" data-open><img src="screenshots/discovery.jpg" alt="An artist dossier: portrait, biography, facts, related artists and source credits." width="2800" height="1938" loading="lazy"><figcaption><b>Artist dossier</b>Biography, facts and sources, with credit where it’s due.</figcaption></figure>
+      <figure class="shot rail-item" data-open><img src="screenshots/podcast.jpg" alt="The podcasts screen." width="2802" height="1938" loading="lazy"><figcaption><b>Podcasts</b>Your shows, on the same shelf.</figcaption></figure>
+      <figure class="shot rail-item" data-open><img src="screenshots/internet-radio.jpg" alt="The internet radio screen with stations." width="2798" height="1932" loading="lazy"><figcaption><b>Internet radio</b>Stations, alongside everything else.</figcaption></figure>
+      <figure class="shot rail-item" data-open><img src="screenshots/internet-radio-explore-world.jpg" alt="Exploring internet radio stations around the world." width="2800" height="1936" loading="lazy"><figcaption><b>Explore the world</b>Browse stations from around the world.</figcaption></figure>
+    </div>
+    <div class="rail-ctl">
+      <button type="button" data-rail-prev aria-label="Previous">←</button>
+      <button type="button" data-rail-next aria-label="Next">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- 06 SHELF -->
+<section class="chapter shelf" id="shelf">
+  <div class="shelf-grid">
+    <div class="shelf-steps">
+      <header class="chapter-head reveal">
+        <span class="num">06</span>
+        <h2>A real <em>bookshelf,</em> lit from above.</h2>
+      </header>
+      <article class="step" data-step="0" data-src="screenshots/bookshelf.png" data-alt="The bookshelf: a wooden shelf with Continue Reading, Audiobooks and eBooks rows, and a detail panel for the selected book.">
+        <h3>Everything unfinished, at eye level.</h3>
+        <p>Continue Reading sits on the top shelf. Audiobooks and eBooks keep their own shelves, with progress on every spine.</p>
+      </article>
+      <article class="step" data-step="1" data-src="screenshots/bookshelf-ebook-read-chapters.png" data-alt="Reading an eBook with the chapter list open.">
+        <h3>Read it properly.</h3>
+        <p>EPUBs open in a quiet reader with chapters, notes and marks close at hand.</p>
+      </article>
+      <article class="step" data-step="2" data-src="screenshots/bookshelf-ebook-fullscreen.png" data-alt="An eBook in full-screen reading mode.">
+        <h3>Then make the room disappear.</h3>
+        <p>Full screen takes over the window; the page is all that’s left.</p>
+      </article>
+      <article class="step" data-step="3" data-src="screenshots/bookeself-ebook-listening.png" data-alt="An eBook being read aloud while listening controls are shown.">
+        <h3>Or let it read to you.</h3>
+        <p>Narrated eBooks join the same queue as your music and podcasts.</p>
+      </article>
+    </div>
+    <div class="shelf-sticky">
+      <figure class="shot" data-open>
+        <img id="shelf-img" src="screenshots/bookshelf.png" alt="The bookshelf: a wooden shelf with Continue Reading, Audiobooks and eBooks rows, and a detail panel for the selected book." width="2796" height="1934" loading="lazy">
+      </figure>
+      <ol class="pips" aria-hidden="true"><li class="on"></li><li></li><li></li><li></li></ol>
+    </div>
+  </div>
+</section>
+
+<!-- 07 AUDIOPHILE -->
+<section class="chapter audiophile" id="audiophile">
+  <header class="chapter-head reveal">
+    <span class="num">07</span>
+    <h2>The console <em>tells you the truth.</em></h2>
+    <p>Source, decoder, DSP, output. Newtro reports only what the browser and the operating system can actually observe, and says “unverified” when it can’t prove bit-perfect delivery. No theatre.</p>
+  </header>
+
+  <div class="aud" data-aud>
+    <div class="aud-tabs" role="tablist" aria-label="Audiophile console">
+      <button role="tab" aria-selected="true"  data-src="screenshots/audiophile-console.jpg"     data-alt="Audiophile Console: now playing."                         data-cap="Now playing, in detail."><span>Now playing</span><i></i></button>
+      <button role="tab" aria-selected="false" data-src="screenshots/audiophile-signal-path.jpg" data-alt="Signal path: source, decode and render, DSP and EQ, and output as four connected stages." data-cap="Four stages, one live route."><span>Signal path</span><i></i></button>
+      <button role="tab" aria-selected="false" data-src="screenshots/audiophile-dsp.jpg"         data-alt="DSP and EQ controls."                                    data-cap="Shape the sound, or leave it untouched."><span>DSP &amp; EQ</span><i></i></button>
+      <button role="tab" aria-selected="false" data-src="screenshots/audiophile-dac.jpg"         data-alt="Output and USB DAC selection."                           data-cap="Pick the output you listen through."><span>Output</span><i></i></button>
+      <button role="tab" aria-selected="false" data-src="screenshots/audiophile-profile.jpg"     data-alt="Saved audio profiles."                                   data-cap="Saved audio profiles."><span>Profiles</span><i></i></button>
+    </div>
+    <figure class="shot aud-shot" data-open>
+      <img id="aud-img" src="screenshots/audiophile-console.jpg" alt="Audiophile Console: now playing." width="2800" height="1936" loading="lazy">
+      <figcaption id="aud-cap">Now playing, in detail.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- GET -->
+<section class="get" id="get">
+  <p class="eyebrow">Personal edition</p>
+  <h2>Bring your shelf <em>home.</em></h2>
+  <p>Newtro is a desktop app built around a local library and your own files. It’s available for macOS today; the Windows build is still being tested.</p>
+  <div class="hero-actions">
+    <a class="btn" href="#">Download for macOS</a>
+    <span class="btn btn-ghost btn-off" role="link" aria-disabled="true" title="Not fully tested on Windows yet">Windows · coming soon</span>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <span class="foot-mark">Newtro.</span>
+  <p>Reviving retro audio with modern tools.</p>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+  <button class="lb-close" type="button" aria-label="Close">×</button>
+  <button class="lb-nav lb-prev" type="button" aria-label="Previous screenshot">←</button>
+  <img alt="">
+  <button class="lb-nav lb-next" type="button" aria-label="Next screenshot">→</button>
+  <p class="lb-cap"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
