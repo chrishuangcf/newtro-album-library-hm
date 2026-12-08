@@ -1,0 +1,5 @@
+# Release binaries go in GitHub Releases, never in the repository (100 MB file limit)
+*.zip
+*.dmg
+*.sha256
+.DS_Store
