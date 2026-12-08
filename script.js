@@ -1,3 +1,7 @@
+/* Donations. Put your link here (Buy Me a Coffee, Ko-fi, GitHub Sponsors, PayPal.me...).
+   Leave all empty and the whole "Support" block stays hidden. Use `url` for one link, or set coffee/beer separately. */
+const DONATE = { url: "https://ko-fi.com/photodesignch", coffee: "", beer: "" };
+
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -212,4 +216,15 @@
     if (e.key === 'ArrowLeft') open(cur - 1);
     if (e.key === 'ArrowRight') open(cur + 1);
   });
+
+  /* ---- donate buttons: only shown when a link is configured ---- */
+  (() => {
+    const links = { coffee: DONATE.coffee || DONATE.url, beer: DONATE.beer || DONATE.url };
+    if (!links.coffee && !links.beer) return;
+    $$('[data-donate-link]').forEach((a) => {
+      const href = links[a.dataset.donateLink];
+      if (href) a.href = href; else a.hidden = true;
+    });
+    $$('[data-donate], [data-donate-foot]').forEach((el) => { el.hidden = false; });
+  })();
 })();

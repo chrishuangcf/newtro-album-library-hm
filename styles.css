@@ -336,3 +336,32 @@ a.inline:hover { color: var(--amber); }
   .compare td:nth-of-type(1)::before { content: "Then"; }
   .compare td:nth-of-type(2)::before { content: "Now"; color: var(--amber); }
 }
+
+/* ---------- download requirements, licensing note, donate ---------- */
+.get { max-width: 980px; }
+.reqs { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 0; margin: 26px 0 0; }
+.reqs li { padding: 8px 14px; border: 1px solid var(--line); border-radius: 99px; font-size: 13px; color: var(--ink-2); }
+.reqs b { color: var(--ink); font-weight: 500; margin-right: 6px; }
+.get-notes { display: grid; grid-template-columns: 1fr; gap: 20px; margin-top: clamp(48px, 7vw, 90px); text-align: left; }
+.get-notes .note-card { margin-top: 0; gap: 12px; }
+.get-notes .note-card > span { line-height: 1.55; }
+.get-notes .note-card > b { font-size: 24px; }
+.get-notes .note-card strong { color: var(--ink); font-weight: 500; }
+.get-notes .note-card[hidden] { display: none; }
+.support { border-left-color: var(--periwinkle); background: linear-gradient(90deg, rgba(152, 164, 255, .08), transparent); }
+.donate-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+.donate { display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border-radius: 99px; text-decoration: none; font-weight: 500; font-size: 15px; color: #1a1208; transition: transform .25s var(--ease), filter .2s; }
+.donate:hover { transform: translateY(-2px); filter: brightness(1.08); }
+.donate-coffee { background: #f2c14e; }
+.donate-beer { background: #e9a35f; }
+.foot-support { margin-left: auto; }
+.foot-support + .foot-prev { margin-left: 0; }
+.foot-support[hidden] { display: none; }
+@media (min-width: 900px) { .get-notes { grid-template-columns: 1.35fr 1fr; align-items: start; } }
+
+.get-side { display: grid; gap: 20px; align-content: start; }
+.get-side .note-card[hidden] { display: none; }
+.links { border-left-color: var(--ink-3); background: linear-gradient(90deg, rgba(236, 232, 225, .05), transparent); }
+.links .link-arrow { justify-self: start; margin-top: 4px; }
+.foot-license { margin-left: auto; }
+.foot-license ~ .foot-support, .foot-license ~ .foot-prev { margin-left: 0; }

@@ -44,7 +44,7 @@
     <dl class="hero-facts reveal">
       <div><dt>Plays</dt><dd>CD · MiniDisc · Vinyl · Cassette · Digital</dd></div>
       <div><dt>Also holds</dt><dd>Podcasts · Radio · Audiobooks · eBooks</dd></div>
-      <div><dt>Runs on</dt><dd>Desktop app for macOS (Apple silicon) · Windows to follow</dd></div>
+      <div><dt>Runs on</dt><dd>Mac desktop app · Apple silicon only for now · Windows to follow</dd></div>
     </dl>
   </div>
 
@@ -297,12 +297,47 @@
 
 <!-- GET -->
 <section class="get" id="get">
-  <p class="eyebrow">Personal edition</p>
+  <p class="eyebrow">Free to download</p>
   <h2>Bring your shelf <em>home.</em></h2>
-  <p>Newtro is a desktop app built around a local library and your own files. Version 1.0 is available now for Macs with Apple silicon (macOS 12 or later). Unzip it, drag Newtro to Applications and open it. A Windows version will follow later.</p>
+  <p>Newtro is a desktop app built around a local library and your own files. Version 1.0 is ready to download. Unzip it, drag Newtro to Applications and open it.</p>
   <div class="hero-actions">
-    <a class="btn" href="https://github.com/chrishuangcf/newtro-album-library-hm/releases/latest/download/Newtro-mac-arm64.zip">Download for macOS <span aria-hidden="true">↓</span></a>
-    <span class="btn btn-ghost btn-off" role="link" aria-disabled="true" title="A Windows version will follow">Windows · later</span>
+    <a class="btn" href="https://github.com/chrishuangcf/newtro-album-library-hm/releases/latest/download/Newtro-mac-arm64.zip">Download for macOS <span aria-hidden="true">&darr;</span></a>
+    <span class="btn btn-ghost btn-off" role="link" aria-disabled="true" title="A Windows version will follow">Windows &middot; later</span>
+  </div>
+  <ul class="reqs" aria-label="System requirements">
+    <li><b>Apple silicon only</b> M1 or newer</li>
+    <li><b>macOS 12</b> or later</li>
+    <li><b>Not yet</b> Intel Macs, Windows</li>
+  </ul>
+
+  <div class="get-notes">
+    <aside class="note-card" id="why-direct" aria-labelledby="why-direct-t">
+      <b id="why-direct-t">Why a direct download, not the App Store?</b>
+      <span>Newtro&rsquo;s MiniDisc support uses <a class="inline" href="https://github.com/cybercase/netmd-js" target="_blank" rel="noopener">netmd-js</a>, an open-source library licensed <strong>GPL-2.0</strong>. It was written by Stefano Brilli and Asivery as the engine behind <a class="inline" href="https://github.com/cybercase/webminidisc" target="_blank" rel="noopener">Web MiniDisc</a> and Web MiniDisc Pro. The GPL guarantees everyone who receives the software the right to its source and to share it under the same terms. The App Store&rsquo;s license adds restrictions the GPL does not allow, so software containing GPL code cannot be distributed there.</span>
+      <span>The build is still signed and notarized by Apple, so macOS opens it without warnings. It simply comes from this page instead of the App Store, and for now it is built for Apple silicon Macs only.</span>
+    </aside>
+
+    <div class="get-side">
+    <aside class="note-card support" id="support" data-donate hidden aria-labelledby="support-t">
+      <b id="support-t">Free to use. Please chip in.</b>
+      <span>Newtro is free, and most of its features will stay free. If it earns a place on your desk, a coffee or a beer helps me keep building it.</span>
+      <div class="donate-row">
+        <a class="donate donate-coffee" data-donate-link="coffee" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 9h11v5a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V9Zm11 1.5h1.5a2.5 2.5 0 0 1 0 5H16M8 3v3M11.5 3v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Buy me a coffee
+        </a>
+        <a class="donate donate-beer" data-donate-link="beer" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 8h9v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V8Zm9 2h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2M6 8c-1-1.7.3-3.5 2-3.5.5-1.2 2-1.7 3-1 .8-.7 2.3-.5 2.8.6 1.5 0 2.5 1.6 1.2 3.9M9.5 11v6M12.5 11v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Buy me a beer
+        </a>
+      </div>
+    </aside>
+    <aside class="note-card links" id="source-licenses" aria-labelledby="src-t">
+      <b id="src-t">Source and licenses</b>
+      <span>Newtro is released under the GNU GPL v2 and includes open-source components. Read the license, the credits and where to get the source code.</span>
+      <a class="link-arrow" href="licenses.html">Source and licenses <span aria-hidden="true">&rarr;</span></a>
+    </aside>
+    </div>
   </div>
 </section>
 
@@ -311,6 +346,8 @@
 <footer class="foot">
   <span class="foot-mark">Newtro.</span>
   <p>Reviving retro audio with modern tools.</p>
+  <a class="foot-license" href="licenses.html">Source and licenses</a>
+  <a class="foot-support" href="#support" data-donate-foot hidden>Support Newtro</a>
   <a class="foot-prev" href="https://github.com/chrishuangcf/minidisc-library" target="_blank" rel="noopener">Previous version ↗</a>
   <a href="#top">Back to top ↑</a>
 </footer>

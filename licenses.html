@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Source and licenses — Newtro.</title>
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>.doc{max-width:820px;margin:0 auto;padding:150px var(--pad) 90px}.doc h1{font-size:clamp(40px,6vw,72px);line-height:1;margin:18px 0 10px}.doc h2{font-size:28px;margin:44px 0 10px}.doc p,.doc li{color:var(--ink-2)}.doc ul{padding-left:20px}.doc li{margin:6px 0}.doc a{color:var(--ink);text-decoration-color:var(--amber);text-underline-offset:3px}.doc .meta{font:11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}.doc table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:12px}.doc th,.doc td{text-align:left;vertical-align:top;padding:14px 14px 14px 0;border-top:1px solid var(--line);color:var(--ink-2)}.doc th{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);border-top:0}.doc td:first-child{color:var(--ink);white-space:nowrap}@media(max-width:640px){.doc td:first-child{white-space:normal}}</style>
+</head>
+<body>
+<header class="nav"><a class="wordmark" href="index.html"><svg viewBox="0 0 48 48" width="26" height="26" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="24" r="13" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/><circle cx="24" cy="24" r="4.5" fill="currentColor"/></svg><span>Newtro.</span></a><a class="nav-cta" href="index.html" style="margin-left:auto">Back to home</a></header>
+<main class="doc">
+<p class="meta">Source and licenses</p>
+<h1>Free software, <em>with the source.</em></h1>
+<p>Newtro Album Library Manager is released under the <b>GNU General Public License, version 2</b>. Copyright &copy; 2025&ndash;2026 Chris Huang. You may use it, share it and modify it under that license. It comes with no warranty.</p>
+
+<h2>Source code</h2>
+<p>The complete corresponding source code for Newtro is at
+<a href="https://github.com/chrishuangcf/newtro-album-library" target="_blank" rel="noopener">github.com/chrishuangcf/newtro-album-library</a>.
+Each download on the <a href="https://github.com/chrishuangcf/newtro-album-library-hm/releases" target="_blank" rel="noopener">releases page</a> is built from the matching version of that repository.
+If you cannot reach the repository, contact the author through the releases page and the source for the version you received will be provided.</p>
+<p>The full license text is in the app (Help &rsaquo; Licenses and Credits) and at
+<a href="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html" target="_blank" rel="noopener">gnu.org/licenses/old-licenses/gpl-2.0.html</a>.</p>
+
+<h2>Why this build is on a website and not the App Store</h2>
+<p>Newtro&rsquo;s MiniDisc (NetMD) support includes <a href="https://github.com/cybercase/netmd-js" target="_blank" rel="noopener">netmd-js</a>, which is licensed GPL-2.0. A program that includes GPL code is distributed under the GPL as a whole. The GPL gives everyone who receives the software the right to its source and to share it on the same terms, and the Mac App Store&rsquo;s license adds restrictions the GPL does not allow, so a build with this library cannot be distributed through the App Store. The build is signed and notarized by Apple, and is free to download from this site.</p>
+
+<h2>Components that need a notice</h2>
+<table>
+<thead><tr><th>Component</th><th>License</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>netmd-js 4.4.1</td><td>GPL-2.0</td><td>Copyright &copy; Stefano Brilli and Asivery. The library behind <a href="https://github.com/cybercase/webminidisc" target="_blank" rel="noopener">Web MiniDisc</a> and Web MiniDisc Pro.</td></tr>
+<tr><td>FFmpeg 7.1</td><td>LGPL-2.1-or-later</td><td>Built from the unmodified upstream source (<a href="https://ffmpeg.org/releases/ffmpeg-7.1.tar.xz" target="_blank" rel="noopener">ffmpeg-7.1.tar.xz</a>) with no GPL or non-free parts.</td></tr>
+<tr><td>mutagen 1.47</td><td>GPL-2.0-or-later</td><td>Audio tag reading and writing.</td></tr>
+<tr><td>Python 3.11</td><td>PSF License</td><td>Bundled interpreter.</td></tr>
+<tr><td>Electron</td><td>MIT</td><td>Application shell.</td></tr>
+<tr><td>Angular and most front-end packages</td><td>MIT, ISC, BSD</td><td>Full list with license texts in the app (Help &rsaquo; Licenses and Credits &rsaquo; <code>3rdpartylicenses.txt</code>).</td></tr>
+<tr><td>jsbi, rxjs, localforage, pdf.js</td><td>Apache-2.0</td><td>Listed in <code>3rdpartylicenses.txt</code>.</td></tr>
+<tr><td>FastAPI, SQLAlchemy, httpx, Pillow, RapidFuzz and others</td><td>MIT, BSD and similar</td><td>Python backend.</td></tr>
+</tbody>
+</table>
+
+<h2>Data sources</h2>
+<p>Metadata and images come from MusicBrainz and the Cover Art Archive, Wikipedia, Wikidata and Wikimedia Commons, Last.fm (optional), Radio Browser and Apple&rsquo;s iTunes Search. Each remains under its own terms.</p>
+</main>
+<footer class="foot"><span class="foot-mark">Newtro.</span><p>Reviving retro audio with modern tools.</p><a href="privacy.html" style="margin-left:auto">Privacy</a><a href="support.html" style="margin-left:0">Support</a></footer>
+</body>
+</html>
